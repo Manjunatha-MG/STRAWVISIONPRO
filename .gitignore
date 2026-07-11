@@ -1,0 +1,9 @@
+straw/
+venv/
+__pycache__/
+*.pyc
+*.keras
+*.h5
+.vscode/
+.idea/
+.env

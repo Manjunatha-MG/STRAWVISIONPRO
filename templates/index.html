@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS for Hover Effect -->
+    <style>
+        .feature-box {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .feature-box h4 {
+            transition: color 0.3s ease;
+        }
+
+        .feature-box:hover h4 {
+            color: rgb(160, 96, 96);
+        }
+    </style>
+    <title>StrawVisionPro</title>
+</head>
+
+<body>
+    {% include 'navbar.html '%}
+
+    <div style="margin: 0; padding: 0; height: 100vh; width: 100vw; position: relative;">
+        <img src="../static/images/bg/h2.jpg" alt="colon cancer" class="img-fluid"
+            style="width: 100vw; height: 100vh; object-fit: cover; margin: 0; padding: 0; display: block;">
+
+        <!-- Text and Button -->
+        <div style="position: absolute; top: 40%; left: 15%; color: white; ">
+            <h1 style="font-size: 3rem; margin: 0; color: rgb(175, 84, 84);">Instant Diagnosis</h1>
+            <p style="font-size: 1.5rem; margin: 10px 0; color: rgb(158, 81, 81);">Discover rare fruits and their
+                benefits.</p>
+            <a href="#explore" class="btn btn-light" style="padding: 10px 20px; font-size: 1.2rem;">Discover</a>
+        </div>
+    </div>
+
+    <div class="container-fluid" style="background-color: #790252;">
+        <div class="row d-flex justify-content-center gap-3 p-3">
+            <!-- Feature 1 -->
+            <div class="col-md-3 p-4 text-black rounded feature-box" style="background-color: aliceblue; ">
+                <h4 class="text-center fw-semibold">Early Detection</h4>
+                <hr>
+                <img src="../static/images/bg/k1.jpg" alt="Preventative Insights" class="img-fluid mb-3"
+                    style="border-radius: 8px;">
+                <p class="fs-6">
+                    Identify disease symptoms in their initial stages, ensuring timely intervention to prevent crop
+                    loss.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="col-md-3 p-4  text-black rounded feature-box" style="background-color: aliceblue;">
+                <h4 class="text-center fw-semibold">Disease Classification</h4>
+                <hr>
+                <img src="../static/images/bg/k2.jpg" alt="Preventative Insights" class="img-fluid mb-3"
+                    style="border-radius: 8px;">
+                <p class="fs-6">
+                    Accurately classify a variety of strawberry leaf diseases using our advanced AI model.Leverage
+                    cutting-edge technology for precise and reliable disease identification.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="col-md-3 p-4 text-black rounded feature-box" style="background-color: aliceblue;">
+                <h4 class="text-center fw-semibold">Preventative Insights</h4>
+                <hr>
+                <img src="../static/images/bg/k3.webp" alt="Preventative Insights" class="img-fluid mb-3"
+                    style="border-radius: 8px;">
+                <p class="fs-6">
+                    Gain actionable insights to apply preventive measures and safeguard your strawberry harvest.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+
+    {% include 'footer.html' %}
+
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep learning models</title>
+</head>
+
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="container p-3 mt-3 rounded" style="background-color: #AF0171;">
+        <div class="container bg-primary-subtle p-4 ">
+            <h3 class="fw-semibold text-center">AI-Powered Plant Pathology. </h3>
+            <hr>
+            <p class="fs-custom">
+                At the core of Berry Bright lies a specialized deep learning model, meticulously trained to identify
+                Leaf Scorch, a common and destructive fungal disease that can severely impact strawberry yield and
+                quality. Our model excels at detecting early signs of infection, such as chlorotic lesions and necrotic
+                spots, allowing growers to intervene promptly and prevent further damage. By analyzing leaf images, our
+                model can detect early signs of infection, allowing you to take timely preventive measures.
+            </p>
+        </div>
+    </div>
+
+    <h1 class="text-center fw-semibold  mt-5">Algorithms Used for Model Training</h1>
+    <div class="container-fluid p-4">
+        <div class="row p-3 d-flex justify-content-center gap-1 rounded">
+
+            <div class="col-md-4 p-3 text-white " style="background-color: #AF0171;">
+                <img src="../static/images/model/cnn.webp" alt="CNN Model" class="img-fluid">
+                <h2 class="text-center fw-semibold"> Convolutional Neural Network (CNN)</h2>
+                <hr class="opacity-75">
+                <p class="fs-5">
+                    A custom-built Convolutional Neural Network (CNN) rounds out CherryGuard's technology stack. CNNs
+                    are widely regarded for their strength in image classification, and our tailored model has been
+                    optimized specifically for detecting diseases in cherry plants. This CNN architecture is trained to
+                    identify unique visual characteristics associated with various diseases, achieving a remarkable 98%+
+                    accuracy rate in classification. The CNN's robust performance contributes to CherryGuard's high
+                    reliability in delivering actionable insights.
+                </p>
+            </div>
+
+            <div class="col-md-3 text-white p-3" style="background-color: #AF0171;">
+                <img src="../static/images/model/inceptionv3.png" alt="InceptionV3 Model" class="img-fluid">
+                <h2 class="text-center fw-semibold">InceptionV3</h2>
+                <hr class="opacity-75">
+                <p class="fs-5">
+                    InceptionV3 is a sophisticated deep learning architecture that has been proven to excel in image
+                    classification tasks. By incorporating multiple convolutional layers with varying filter sizes,
+                    InceptionV3 can capture a wide range of visual patterns, making it highly effective in detecting
+                    Leaf Scorch in strawberry plants.
+                </p>
+            </div>
+
+            <div class="col-md-4 p-3 text-white " style="background-color: #AF0171;">
+                <img src="../static/images/model/xception.png" alt="xception Model" class="img-thumbnail">
+                <h2 class="text-center fw-semibold">Xception</h2>
+                <hr>
+                <p class="fs-5">
+                    Xception, an advanced variant of InceptionV3, takes image classification to new heights. This model
+                    employs depthwise separable convolutions, which significantly reduce the number of parameters while
+                    maintaining high performance. Xception is particularly well-suited for identifying complex patterns
+                    in strawberry leaf images, leading to accurate and reliable disease detection.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>

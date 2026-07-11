@@ -1,0 +1,25 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    /* overflow: hidden; Ensures no scrollbars */
+}
+
+
+.fs-custom {
+    font-size: 20px;
+}
+
+.bg-primary {
+    background-color: #FF69B4 !important;
+}
+
+
+.bg-primary-subtle {
+    background-color: #f0f2f5 !important;
+}
+
+.btn-primary {
+    background-color: #FF69B4 !important;
+    color: #fff !important;
+    border: none;
+}
